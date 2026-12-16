@@ -8,7 +8,7 @@
   "turnover_date": "2026-12-15",
   "turnover_universe_size": 87,
   "turnover_top_n": 100,
-  "calculated_at": "2026-12-15T17:40:11+09:00",
+  "calculated_at": "2026-12-16T14:04:07+09:00",
   "formula_version": "v1.2.2_zenith_free_turnover_top100_date_lag",
   "score_formula": {
     "buy_reduction": 35,
